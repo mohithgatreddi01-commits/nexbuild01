@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090D16" />
+  <meta name="description" content="NEXBUILD — High-converting, locally optimised websites for clinics, salons, restaurants, spas, and gyms in Visakhapatnam, Mumbai, and across India." />
+  <title>NEXBUILD | High-Converting Websites &amp; Local SEO for Indian Businesses</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "NEXBUILD",
+        "description": "Website development and local SEO agency building fast, mobile-first, high-converting websites for clinics, salons, restaurants, spas, and gyms in India.",
+        "telephone": "+919581458968",
+        "email": "hellonexbuild@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Visakhapatnam",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        },
+        "areaServed": ["Visakhapatnam", "Mumbai", "India"]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Pure-CSS Splash Screen -->
+  <div class="fast-splash" id="fastSplash" aria-hidden="true">
+    <div class="splash-inner">
+      <img src="assets/nexbuild-logo-hd.svg" alt="" width="240" height="75" class="splash-logo" />
+      <div class="splash-line"></div>
+    </div>
+  </div>
+
+  <!-- GPU Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ==================== 1. CLEAN TOP NAVBAR WITH SIDE MENU TOGGLE ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="nav-left-group">
+        <button type="button" class="side-menu-trigger" id="sideMenuOpenBtn" aria-label="Open navigation drawer" aria-expanded="false" aria-controls="sideDrawer">
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span class="menu-label">Menu</span>
+        </button>
+
+        <a href="#home" class="brand-logo" aria-label="NEXBUILD Home">
+          <img src="assets/nexbuild-logo-hd.svg" alt="NEXBUILD" width="165" height="51" class="navbar-logo-img" />
+        </a>
+      </div>
+
+      <div class="nav-right-controls">
+        <a
+          href="https://wa.me/919581458968?text=Hi%20NEXBUILD%2C%20I%20would%20like%20to%20discuss%20a%20website%20for%20my%20business."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-whatsapp-pill"
+          aria-label="Chat on WhatsApp"
+        >
+          💬 <span>WhatsApp</span>
+        </a>
+
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Toggle Dark / Light Mode">
+          <span class="theme-icon sun" aria-hidden="true">☀️</span>
+          <span class="theme-icon moon" aria-hidden="true">🌙</span>
+        </button>
+
+        <a href="#contact" class="nav-cta-btn">Start Project</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SLIDE-OUT SIDE NAVIGATION DRAWER ==================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="side-drawer" id="sideDrawer" aria-label="Site Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <img src="assets/nexbuild-logo-hd.svg" alt="NEXBUILD" width="150" height="46" />
+      <button type="button" class="drawer-close-btn" id="sideMenuCloseBtn" aria-label="Close navigation drawer">✕</button>
+    </div>
+
+    <div class="drawer-tagline">Visakhapatnam • Mumbai • All India</div>
+
+    <nav class="drawer-nav">
+      <a href="#home" class="drawer-link active"><span>🏠</span> Home</a>
+      <a href="#about" class="drawer-link"><span>✨</span> About NEXBUILD</a>
+      <a href="#niches" class="drawer-link"><span>🎯</span> Industry &amp; City Solutions</a>
+      <a href="#compare" class="drawer-link"><span>↔️</span> Before vs. After Slider</a>
+      <a href="#cases" class="drawer-link"><span>🏆</span> Live Work &amp; Case Studies</a>
+      <a href="#work" class="drawer-link"><span>🖥️</span> Interactive Concept Demos</a>
+      <a href="#audit" class="drawer-link highlight"><span>📋</span> Free 41-Point Website Audit</a>
+      <a href="#estimator" class="drawer-link"><span>🛠️</span> Project Scope Builder</a>
+      <a href="#contact" class="drawer-link"><span>📞</span> Contact &amp; Free Quote</a>
+    </nav>
+
+    <div class="drawer-footer">
+      <a href="https://aniqgajuwaka.pythonanywhere.com/" target="_blank" rel="noopener noreferrer" class="drawer-live-badge">
+        ● Live Client: Aniq Salon Gajuwaka ↗
+      </a>
+      <a href="https://wa.me/919581458968?text=Hi%20NEXBUILD%2C%20I%20would%20like%20a%20free%20website%20consultation." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" style="margin-top:0.65rem;">
+        💬 Chat on WhatsApp
+      </a>
+      <a href="admin.html" class="drawer-admin-link">🔒 Agency Admin OS</a>
+    </div>
+  </aside>
+
+  <main>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-top-row">
+            <span class="hero-badge">
+              <span class="badge-pulse"></span>
+              Visakhapatnam • Mumbai • All India
+            </span>
+            <a href="https://aniqgajuwaka.pythonanywhere.com/" target="_blank" rel="noopener noreferrer" class="live-client-pill">
+              ● Live Client: Aniq Salon Gajuwaka ↗
+            </a>
+          </div>
+          <h1 class="hero-title">
+            Turn Local Searches Into <span class="gradient-text">Paying Customers</span> With a High-Converting Website Built for Indian Businesses.
+          </h1>
+          <p class="hero-description">
+            NEXBUILD designs lightning-fast, mobile-first websites tailored for clinics, salons, restaurants, spas, and gyms. We combine local SEO optimization with intuitive booking flows so more nearby clients find, trust, and choose your business.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/919581458968?text=Hi%20NEXBUILD%2C%20I%20want%20to%20build%20a%20high-converting%20website%20for%20my%20business."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <span>Get Free Layout Plan on WhatsApp</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#about" class="btn btn-outline">Discover NEXBUILD ↓</a>
+          </div>
+
+          <ul class="hero-benefits-list">
+            <li>
+              <span class="hl-dot cyan"></span>
+              <div><strong>Built for Local Dominance:</strong> Optimized with Google Maps integration, fast mobile performance, and local search keywords to capture high-intent customers in your city.</div>
+            </li>
+            <li>
+              <span class="hl-dot violet"></span>
+              <div><strong>Friction-Free Bookings:</strong> Integrated WhatsApp chat buttons and simple enquiry forms that turn casual website visitors into confirmed appointments.</div>
+            </li>
+            <li>
+              <span class="hl-dot emerald"></span>
+              <div><strong>Zero Technical Hassle:</strong> Fully responsive, secure, and easy-to-manage web solutions designed to grow your revenue from day one.</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-badge fb-top">
+            <span class="fb-icon" aria-hidden="true">⚡</span>
+            <div><strong>60fps Turbo Core</strong><small>Zero Lag on Any Device</small></div>
+          </div>
+
+          <div class="mockup-window">
+            <div class="mockup-topbar">
+              <div class="mockup-dots"><span></span><span></span><span></span></div>
+              <div class="mockup-url">nexbuild01.vercel.app</div>
+              <span class="mockup-live">HTTPS SECURE</span>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-banner-grad">
+                <span class="mb-pill">LOCAL SEO &amp; AI SEARCH READY</span>
+                <h3>Clinics • Salons • Restaurants • Spas • Gyms</h3>
+                <div class="mb-bars"><span style="width: 85%"></span><span style="width: 60%"></span></div>
+              </div>
+              <div class="mockup-cards-grid">
+                <div class="mc-box box-blue"><span class="mc-tag">Mobile UX</span><strong>Tap-Friendly</strong></div>
+                <div class="mc-box box-cyan"><span class="mc-tag">Bookings</span><strong>1-Tap WhatsApp</strong></div>
+                <div class="mc-box box-purple"><span class="mc-tag">Visibility</span><strong>Maps &amp; AI Ready</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge fb-bottom">
+            <span class="fb-icon" aria-hidden="true">📋</span>
+            <div><strong>7-Point Audit</strong><small>Built-In Quality Standard</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightweight Marquee Ticker -->
+    <div class="marquee-bar" aria-hidden="true">
+      <div class="marquee-track">
+        <span>CLINICS &amp; HEALTHCARE</span><span class="m-star">✦</span>
+        <span>SALONS &amp; WELLNESS SPAS</span><span class="m-star">✦</span>
+        <span>RESTAURANTS &amp; CAFES</span><span class="m-star">✦</span>
+        <span>GYMS &amp; FITNESS STUDIOS</span><span class="m-star">✦</span>
+        <span>WHATSAPP CLICK-TO-CHAT</span><span class="m-star">✦</span>
+        <span>LOCAL SEO &amp; GOOGLE MAPS</span><span class="m-star">✦</span>
+        <span>CLINICS &amp; HEALTHCARE</span><span class="m-star">✦</span>
+        <span>SALONS &amp; WELLNESS SPAS</span><span class="m-star">✦</span>
+        <span>RESTAURANTS &amp; CAFES</span><span class="m-star">✦</span>
+        <span>GYMS &amp; FITNESS STUDIOS</span><span class="m-star">✦</span>
+        <span>WHATSAPP CLICK-TO-CHAT</span><span class="m-star">✦</span>
+        <span>LOCAL SEO &amp; GOOGLE MAPS</span><span class="m-star">✦</span>
+      </div>
+    </div>
+
+    <!-- ==================== 3. ATTRACTIVE ABOUT US SECTION ON HOME PAGE ==================== -->
+    <section class="section surface-primary" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About NEXBUILD • Visakhapatnam &amp; India</span>
+          <h2 class="section-title">We Don’t Just Build Websites. <span class="gradient-text-accent">We Build Customer Engines.</span></h2>
+          <p class="section-subtitle">
+            Founded in Visakhapatnam and serving ambitious business owners across India, NEXBUILD bridges expressive modern design with practical local SEO and instant WhatsApp conversion flows.
+          </p>
+        </div>
+
+        <!-- High-Impact Value & Trust Strip -->
+        <div class="about-stats-row reveal">
+          <div class="stat-pill-card">
+            <strong class="gradient-text-accent">&lt; 2.0s</strong>
+            <span>Target 4G/5G Mobile Load Speed</span>
+          </div>
+          <div class="stat-pill-card">
+            <strong class="gradient-text-accent">1-Tap</strong>
+            <span>Pre-Filled WhatsApp Booking Flows</span>
+          </div>
+          <div class="stat-pill-card">
+            <strong class="gradient-text-accent">41-Point</strong>
+            <span>Conversion &amp; Local SEO Quality Standard</span>
+          </div>
+          <div class="stat-pill-card">
+            <strong class="gradient-text-accent">7–14 Days</strong>
+            <span>From Concept to Live Launch</span>
+          </div>
+        </div>
+
+        <!-- Engaging Story + Interactive About Explorer -->
+        <div class="about-showcase-grid reveal">
+          <div class="about-story-card">
+            <span class="story-eyebrow">Our Philosophy</span>
+            <h3>Why Indian Local Businesses Trust NEXBUILD</h3>
+            <p>
+              Every day, hundreds of people in your neighbourhood search Google for a trusted clinic, salon, restaurant, spa, or gym. Yet most local businesses lose those ready-to-buy customers to slow templates, broken phone links, or confusing layouts.
+            </p>
+            <p>
+              At <strong>NEXBUILD</strong>, we engineer websites specifically around how Indian customers browse and book on their phones—combining <strong>Google Map Pack alignment</strong>, <strong>AI search readiness (Gemini &amp; ChatGPT)</strong>, and <strong>friction-free WhatsApp inquiries</strong>.
+            </p>
+
+            <div class="about-check-grid">
+              <div>✓ Transparent Pricing &amp; Clear Scope</div>
+              <div>✓ Zero Heavy Bloat or Slow Plugins</div>
+              <div>✓ Built for Phones, Tablets &amp; Desktops</div>
+              <div>✓ Direct Founder Support on WhatsApp</div>
+            </div>
+
+            <div class="about-cta-row">
+              <a href="https://wa.me/919581458968?text=Hi%20NEXBUILD%2C%20I%20read%20about%20your%20studio%20and%20want%20to%20discuss%20a%20website." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Talk Directly With Us on WhatsApp →
+              </a>
+              <button type="button" class="btn btn-outline-dark" id="openMenuFromAboutBtn">
+                ☰ Explore All Tools &amp; Demos
+              </button>
+            </div>
+          </div>
+
+          <div class="about-pillars-stack">
+            <div class="pillar-item">
+              <div class="pillar-num cyan">01</div>
+              <div>
+                <h4>Audit &amp; Local Market Strategy</h4>
+                <p>We identify the exact search keywords, competitor gaps, and booking friction points in your city before writing a single line of code.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-num violet">02</div>
+              <div>
+                <h4>Bespoke, High-Trust Visual Craft</h4>
+                <p>No cookie-cutter templates. We showcase your real premises, team credentials, treatments/menus, and verified customer reviews.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-num emerald">03</div>
+              <div>
+                <h4>WhatsApp &amp; Google Maps Conversion</h4>
+                <p>Sticky click-to-call buttons, pre-filled WhatsApp appointment slots, and embedded Google Maps turn casual clicks into walk-in visits.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-num amber">04</div>
+              <div>
+                <h4>2026 AI Search &amp; Speed Engineered</h4>
+                <p>Clean semantic HTML5, JSON-LD schema markup, and sub-3-second performance ensure both Google and AI assistants recommend your business.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. DEDICATED NICHE & LOCALITY SOLUTIONS ==================== -->
+    <section class="section surface-secondary" id="niches">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Industry &amp; Local SEO Packages</span>
+          <h2 class="section-title">Tailored Solutions by <span class="gradient-text-accent">Industry &amp; City</span></h2>
+          <p class="section-subtitle">Select your business category or city hub below to view exact deliverables, local SEO structure, and conversion features.</p>
+
+          <div class="niche-tab-bar" role="tablist" aria-label="Select Niche or Locality">
+            <button type="button" class="niche-tab active" data-niche-view="clinics">🏥 Clinics &amp; Healthcare</button>
+            <button type="button" class="niche-tab" data-niche-view="salons">💇 Salons &amp; Spas</button>
+            <button type="button" class="niche-tab" data-niche-view="restaurants">🍽️ Restaurants &amp; Gyms</button>
+            <button type="button" class="niche-tab" data-niche-view="localities">📍 Visakhapatnam &amp; Mumbai</button>
+          </div>
+        </div>
+
+        <div class="niche-showcase-card reveal" id="nicheShowcaseContainer"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE BEFORE-VS-AFTER SLIDER ==================== -->
+    <section class="section surface-primary" id="compare">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Visual Transformation</span>
+          <h2 class="section-title">See the <span class="gradient-text-accent">Before vs. After</span> Difference</h2>
+          <p class="section-subtitle">Drag the slider to compare a typical slow template against a fast, WhatsApp-ready NEXBUILD website—or click <strong>Edit / Swap Pictures</strong> to upload your own screenshots anytime.</p>
+        </div>
+
+        <div class="compare-wrapper reveal">
+          <div class="compare-toolbar">
+            <span class="compare-hint">↔ Drag slider left or right to compare</span>
+            <button type="button" class="edit-visual-btn" id="openVisualEditorBtn">
+              ✏️ Edit / Swap Pictures
+            </button>
+          </div>
+
+          <div class="ba-slider-box" id="baSliderBox">
+            <div class="ba-layer ba-after">
+              <img src="assets/after-placeholder.svg" alt="After NEXBUILD Website Upgrade" id="afterPreviewImg" />
+              <span class="ba-tag after-tag" id="afterLabelText">AFTER: NEXBUILD Upgrade (1.2s Load)</span>
+            </div>
+
+            <div class="ba-layer ba-before" id="baBeforeClip" style="width: 50%;">
+              <img src="assets/before-placeholder.svg" alt="Before Outdated Website" id="beforePreviewImg" />
+              <span class="ba-tag before-tag" id="beforeLabelText">BEFORE: Outdated Site (6.4s Load)</span>
+            </div>
+
+            <div class="ba-handle" id="baHandle" style="left: 50%;">
+              <div class="ba-handle-circle">↔</div>
+            </div>
+            <input type="range" min="5" max="95" value="50" class="ba-range-input" id="baRangeInput" aria-label="Slide to compare before and after website" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. LIVE CLIENT WORK & CASE STUDIES ==================== -->
+    <section class="section surface-secondary" id="cases">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Proven Results &amp; Live Client Work</span>
+          <h2 class="section-title">Real Impact for <span class="gradient-text-accent">Local Businesses</span></h2>
+          <p class="section-subtitle">Explore our live deployed work and measurable client results. Click <strong>Edit</strong> on any case study card to swap photos or update client quotes.</p>
+        </div>
+
+        <!-- FLAGSHIP LIVE CLIENT SPOTLIGHT: ANIQ SALON GAJUWAKA -->
+        <div class="flagship-client-banner reveal">
+          <div class="fcb-media">
+            <img src="assets/aniq-salon-showcase.svg" alt="Aniq Salon Gajuwaka Website Built by NEXBUILD" loading="lazy" />
+          </div>
+          <div class="fcb-content">
+            <div class="fcb-badges">
+              <span class="fcb-live-pill">● VERIFIED LIVE CLIENT BUILD</span>
+              <span class="fcb-loc-pill">📍 Gajuwaka, Visakhapatnam</span>
+            </div>
+            <h3>Aniq Salon — Gajuwaka’s Modern Hair &amp; Beauty Website</h3>
+            <p>
+              Designed, engineered, and deployed by <strong>NEXBUILD</strong>. We built Aniq Salon a fast, mobile-first digital presence tailored for Gajuwaka clients—featuring structured salon service menus, effortless mobile navigation, and direct appointment booking flows.
+            </p>
+            <div class="fcb-highlights">
+              <span>✓ Live Production Deployment</span>
+              <span>✓ Mobile-First Salon UX</span>
+              <span>✓ Local Gajuwaka SEO Ready</span>
+            </div>
+            <div class="fcb-actions">
+              <a href="https://aniqgajuwaka.pythonanywhere.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>Visit Live Client Site</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+              <a href="#contact" class="btn btn-outline-dark">Build Similar for My Business →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="casesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. LIVE INTERACTIVE CONCEPT DEMOS ==================== -->
+    <section class="section surface-primary" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Interactive Concept Studio</span>
+          <h2 class="section-title">Test Drive Our <span class="gradient-text-accent">Live Concept Demos</span></h2>
+          <p class="section-subtitle">Launch any concept demonstration below to interact with working menus, booking widgets, and mobile-first layouts.</p>
+
+          <div class="filter-bar" role="group" aria-label="Filter concept projects">
+            <button type="button" class="filter-btn active" data-filter="all">All Concepts</button>
+            <button type="button" class="filter-btn" data-filter="hospitality">Hospitality</button>
+            <button type="button" class="filter-btn" data-filter="wellness">Salon &amp; Wellness</button>
+            <button type="button" class="filter-btn" data-filter="corporate">Clinics &amp; B2B</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <article class="project-card reveal" data-category="wellness" style="border-color: rgba(16, 185, 129, 0.45);">
+            <div class="project-preview preview-salon">
+              <span class="concept-badge" style="background:#065F46;color:#6EE7B7;border-color:#10B981;">● LIVE CLIENT WORK</span>
+              <div class="preview-browser">
+                <div class="pb-nav"><span class="pb-logo">ANIQ SALON</span><span class="pb-cta pink">Gajuwaka</span></div>
+                <div class="pb-content">
+                  <span class="pb-tag">Visakhapatnam • Live Deployment</span>
+                  <div class="pb-heading">Hair, Beauty &amp; Grooming Studio</div>
+                  <div class="pb-cards"><div class="pb-mini-card">Live Website</div><div class="pb-mini-card">Booking Flow</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-category tag-pink">Salon &amp; Beauty • Gajuwaka</span><span class="project-label" style="color:var(--emerald);font-weight:700;">Live Client Site</span></div>
+              <h3>Aniq Salon Gajuwaka (Live Project)</h3>
+              <p>Real client website built by NEXBUILD for Aniq Salon in Gajuwaka, Visakhapatnam—fast mobile UI and direct booking experience.</p>
+              <a href="https://aniqgajuwaka.pythonanywhere.com/" target="_blank" rel="noopener noreferrer" class="btn-preview-modal" style="text-align:center;text-decoration:none;display:block;background:var(--grad-vibrant);color:#fff;border:none;">Open Live Client Website ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="hospitality">
+            <div class="project-preview preview-restaurant">
+              <span class="concept-badge">Concept Demo</span>
+              <div class="preview-browser">
+                <div class="pb-nav"><span class="pb-logo">SAFFRON &amp; OAK</span><span class="pb-cta warm">Reserve Table</span></div>
+                <div class="pb-content">
+                  <span class="pb-tag">Fine Dining &amp; Bistro</span>
+                  <div class="pb-heading">Crafted Flavours, Memorable Evenings</div>
+                  <div class="pb-cards"><div class="pb-mini-card">Interactive Menu</div><div class="pb-mini-card">Table Booking</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-category tag-warm">Hospitality</span><span class="project-label">Concept Demonstration</span></div>
+              <h3>Restaurant Website Demonstration</h3>
+              <p>Test a live interactive dining menu with dish filters and instant table reservation simulation.</p>
+              <button type="button" class="btn-preview-modal" data-demo="restaurant">Launch Live Interactive Demo ▶</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="wellness">
+            <div class="project-preview preview-salon">
+              <span class="concept-badge">Concept Demo</span>
+              <div class="preview-browser">
+                <div class="pb-nav"><span class="pb-logo">AURA STUDIO</span><span class="pb-cta pink">Book Visit</span></div>
+                <div class="pb-content">
+                  <span class="pb-tag">Hair, Spa &amp; Wellness</span>
+                  <div class="pb-heading">Modern Care Tailored To Your Style</div>
+                  <div class="pb-cards"><div class="pb-mini-card">Treatment Picker</div><div class="pb-mini-card">Slot Booking</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-category tag-pink">Beauty &amp; Wellness</span><span class="project-label">Concept Demonstration</span></div>
+              <h3>Salon &amp; Spa Website Demonstration</h3>
+              <p>Try an interactive beauty treatment selector and live appointment slot booking simulator.</p>
+              <button type="button" class="btn-preview-modal" data-demo="salon">Launch Live Interactive Demo ▶</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="corporate">
+            <div class="project-preview preview-business">
+              <span class="concept-badge">Concept Demo</span>
+              <div class="preview-browser">
+                <div class="pb-nav"><span class="pb-logo">VANGUARD CLINIC</span><span class="pb-cta blue">Book Visit</span></div>
+                <div class="pb-content">
+                  <span class="pb-tag">Clinics, Gyms &amp; B2B</span>
+                  <div class="pb-heading">Trusted Care &amp; Structured Solutions</div>
+                  <div class="pb-cards"><div class="pb-mini-card">Treatment Switcher</div><div class="pb-mini-card">Appointment</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-category tag-blue">Clinics &amp; B2B</span><span class="project-label">Concept Demonstration</span></div>
+              <h3>Clinic &amp; Business Website Demonstration</h3>
+              <p>Explore a structured treatment/service switcher and interactive appointment booking preview.</p>
+              <button type="button" class="btn-preview-modal" data-demo="business">Launch Live Interactive Demo ▶</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. INTERACTIVE WEBSITE AUDIT CHECKLIST ==================== -->
+    <section class="section surface-secondary" id="audit">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Free Self-Audit Tool</span>
+          <h2 class="section-title">NEXBUILD <span class="gradient-text-accent">Website Audit Checklist</span></h2>
+          <p class="section-subtitle">Score each item across our 7 core pillars to uncover issues stopping visitors from contacting or booking—and get your top 3 priority fixes instantly.</p>
+        </div>
+
+        <div class="audit-workspace reveal">
+          <div class="audit-checklist-column">
+            <div class="audit-toolbar">
+              <div class="audit-target-input">
+                <label for="auditSiteUrl">Website Being Audited (Optional):</label>
+                <input type="text" id="auditSiteUrl" placeholder="e.g., www.yourbusiness.com" />
+              </div>
+              <div class="audit-quick-btns">
+                <button type="button" class="audit-mini-btn" id="auditResetBtn">Reset All</button>
+                <button type="button" class="audit-mini-btn accent" id="auditPrintBtn">🖨️ Print / Save PDF</button>
+              </div>
+            </div>
+            <div class="audit-accordion" id="auditCategoriesContainer"></div>
+          </div>
+
+          <aside class="audit-scoreboard">
+            <div class="score-ring-card">
+              <span class="summary-tag">Live Website Health Score</span>
+              <div class="score-display">
+                <span class="score-number" id="auditScorePercent">0%</span>
+                <span class="score-badge status-fix" id="auditStatusLabel">Needs Attention</span>
+              </div>
+              <p class="score-counts" id="auditCountsText">0 of 41 checks passed</p>
+              <div class="score-bar-track" aria-hidden="true"><div class="score-bar-fill" id="auditScoreBar" style="width: 0%"></div></div>
+            </div>
+
+            <div class="priority-fixes-card">
+              <h4>🎯 Top 3 Priority Improvements</h4>
+              <p class="pf-hint">Ranked by direct impact on customer calls, bookings &amp; trust:</p>
+              <ol class="priority-list" id="auditPriorityList"></ol>
+            </div>
+
+            <div class="audit-cta-stack">
+              <button type="button" class="btn btn-primary btn-full" id="sendAuditToFormBtn">Send Audit Report to NEXBUILD ↓</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. INTERACTIVE PROJECT SCOPE BUILDER ==================== -->
+    <section class="section surface-primary" id="estimator">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Interactive Tool</span>
+          <h2 class="section-title">Build Your <span class="gradient-text-accent">Project Scope</span></h2>
+          <p class="section-subtitle">Select your website type and desired features below to generate an instant project blueprint and send it straight to our inquiry form.</p>
+        </div>
+
+        <div class="estimator-box reveal">
+          <div class="estimator-controls">
+            <div class="est-step">
+              <h3>1. Choose Your Website Foundation</h3>
+              <div class="est-options" id="estTypeGroup">
+                <button type="button" class="est-pill active" data-type="Landing Page Development" data-pages="1 Focused Page" data-timeline="3–5 Days">
+                  <strong>Landing Page</strong><span>High-converting single page</span>
+                </button>
+                <button type="button" class="est-pill" data-type="Business Website Development" data-pages="4–6 Custom Pages" data-timeline="1–2 Weeks">
+                  <strong>Business Website</strong><span>Multi-page brand flagship</span>
+                </button>
+                <button type="button" class="est-pill" data-type="Portfolio Website" data-pages="3–5 Showcase Pages" data-timeline="5–7 Days">
+                  <strong>Portfolio Site</strong><span>Visual work &amp; bio showcase</span>
+                </button>
+                <button type="button" class="est-pill" data-type="Website Redesign" data-pages="Full Visual Overhaul" data-timeline="1–2 Weeks">
+                  <strong>Website Redesign</strong><span>Modernize an existing site</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="est-step">
+              <h3>2. Toggle Add-On Features</h3>
+              <div class="est-features-grid" id="estFeaturesGroup">
+                <label class="est-check"><input type="checkbox" value="Mobile-First Responsive Layout" checked /><span>📱 Mobile-First Responsive Layout</span></label>
+                <label class="est-check"><input type="checkbox" value="WhatsApp Click-to-Chat Integration" checked /><span>💬 WhatsApp Click-to-Chat Button</span></label>
+                <label class="est-check"><input type="checkbox" value="Under-3s Speed & Image Optimization" checked /><span>⚡ Under-3s Speed Optimization</span></label>
+                <label class="est-check"><input type="checkbox" value="Local SEO, Google Map & Business Hours" checked /><span>📍 Local SEO, Map &amp; Hours</span></label>
+                <label class="est-check"><input type="checkbox" value="Online Booking / Appointment Request Form" /><span>📅 Booking / Appointment Form</span></label>
+                <label class="est-check"><input type="checkbox" value="Customer Reviews & Trust Section" /><span>⭐ Customer Reviews &amp; Trust Badges</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-summary">
+            <span class="summary-tag">Live Scope Blueprint</span>
+            <h3 id="sumTitle">Landing Page Development</h3>
+            <div class="sum-meta-row">
+              <div><small>Structure</small><strong id="sumPages">1 Focused Page</strong></div>
+              <div><small>Est. Turnaround</small><strong id="sumTimeline">3–5 Days</strong></div>
+            </div>
+            <div class="sum-features">
+              <small>Selected Capabilities:</small>
+              <ul id="sumFeatureList"></ul>
+            </div>
+            <button type="button" class="btn btn-primary btn-full" id="applyScopeBtn">Apply Scope to Contact Form ↓</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. CONTACT ==================== -->
+    <section class="section surface-secondary" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Ready to Build <span class="gradient-text-accent">What's Next?</span></h2>
+          <p class="section-subtitle">Have a quick question about pricing, redesigns, or Google Maps visibility? Reach us directly via WhatsApp, phone, or email.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-banner">
+              <h3>NEXBUILD Digital Studio</h3>
+              <p>No pushy sales calls. Share your business name or existing website URL on WhatsApp and we will send a tailored layout plan and timeline.</p>
+              <div class="studio-meta-pills">
+                <span>📍 Location: Visakhapatnam, Andhra Pradesh, India</span>
+                <span>🕒 Hours: Mon – Sat, 10:00 AM – 7:00 PM IST</span>
+              </div>
+            </div>
+
+            <div class="contact-channels">
+              <a href="https://wa.me/919581458968?text=Hi%20NEXBUILD%2C%20I%20would%20like%20to%20enquire%20about%20a%20website%20project." target="_blank" rel="noopener noreferrer" class="channel-card">
+                <div class="channel-icon whatsapp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+                <div class="channel-text"><span class="channel-label">WhatsApp Business (Fastest Reply)</span><strong class="channel-value">+91 95814 58968</strong></div>
+              </a>
+
+              <a href="tel:+919581458968" class="channel-card">
+                <div class="channel-icon phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                <div class="channel-text"><span class="channel-label">Direct Phone Call</span><strong class="channel-value">+91 95814 58968</strong></div>
+              </a>
+
+              <a href="mailto:hellonexbuild@gmail.com?subject=Website%20Inquiry%20-%20NEXBUILD" class="channel-card">
+                <div class="channel-icon email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                <div class="channel-text"><span class="channel-label">Official Email</span><strong class="channel-value">hellonexbuild@gmail.com</strong></div>
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Visakhapatnam%2C+Andhra+Pradesh" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <div class="channel-icon location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div class="channel-text"><span class="channel-label">Studio Location (View on Google Maps)</span><strong class="channel-value">Visakhapatnam, Andhra Pradesh</strong></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal" id="contact-form">
+            <form id="inquiryForm" novalidate>
+              <div class="form-group"><label for="clientName">Your Name *</label><input type="text" id="clientName" name="clientName" placeholder="Enter your full name" required /></div>
+              <div class="form-group"><label for="clientEmail">Your Email *</label><input type="email" id="clientEmail" name="clientEmail" placeholder="you@example.com" required /></div>
+              <div class="form-group">
+                <label for="serviceType">Service Needed</label>
+                <select id="serviceType" name="serviceType">
+                  <option value="Business Website Development">Business Website Development</option>
+                  <option value="Website Redesign">Website Redesign / Audit Fixes</option>
+                  <option value="Landing Page Development">Landing Page Development</option>
+                  <option value="Portfolio Website">Portfolio Website</option>
+                  <option value="Website Maintenance">Website Maintenance</option>
+                  <option value="Digital Solutions">Digital Solutions &amp; Local SEO</option>
+                </select>
+              </div>
+              <div class="form-group"><label for="projectDetails">Project Details / Audit Notes *</label><textarea id="projectDetails" name="projectDetails" rows="5" placeholder="Tell us about your business, existing website URL, and goals..." required></textarea></div>
+              <button type="submit" class="btn btn-primary btn-full">Send Inquiry via WhatsApp &amp; Email</button>
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 11. FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo"><img src="assets/nexbuild-logo-hd.svg" alt="NEXBUILD" width="180" height="56" class="navbar-logo-img" loading="lazy" /></a>
+          <p class="footer-tagline">Building What's Next.</p>
+          <p class="footer-desc">High-converting, locally optimised websites for clinics, salons, restaurants, spas, and gyms in Visakhapatnam, Mumbai &amp; across India.</p>
+          <div class="footer-nap">
+            <p>📍 Visakhapatnam, Andhra Pradesh, India</p>
+            <p>📞 <a href="tel:+919581458968">+91 95814 58968</a> • ✉️ <a href="mailto:hellonexbuild@gmail.com">hellonexbuild@gmail.com</a></p>
+          </div>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About NEXBUILD</a></li>
+            <li><a href="#niches">Niche Solutions</a></li>
+            <li><a href="#compare">Before / After</a></li>
+            <li><a href="#cases">Live Work &amp; Cases</a></li>
+            <li><a href="#audit">Free Website Audit</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h4>Direct Connect &amp; Tools</h4>
+          <p class="social-note">Connect directly via WhatsApp Business, Email, or Phone:</p>
+          <div class="social-links">
+            <a href="https://wa.me/919581458968" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">wa</a>
+            <a href="mailto:hellonexbuild@gmail.com" class="social-btn" aria-label="Email">@</a>
+            <a href="tel:+919581458968" class="social-btn" aria-label="Call">📞</a>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button type="button" class="privacy-trigger" id="privacyModalBtn">Privacy Policy</button>
+            <a href="admin.html" class="privacy-trigger" style="text-decoration:none;">🔒 Agency Admin</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> NEXBUILD Visakhapatnam. All rights reserved.</p>
+        <p class="footer-credit">Crafted by NEXBUILD Digital Studio.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick WhatsApp Button -->
+  <a href="https://wa.me/919581458968?text=Hi%20NEXBUILD%2C%20I%20visited%20your%20website%20and%20would%20like%20to%20talk." target="_blank" rel="noopener noreferrer" class="floating-wa-btn" aria-label="Chat with NEXBUILD on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span>WhatsApp Us</span>
+  </a>
+
+  <!-- Visual & Case Study Editor Modal -->
+  <div class="modal-backdrop" id="visualEditorModal" aria-hidden="true">
+    <div class="modal-box demo-sandbox-box" role="dialog" aria-modal="true" aria-labelledby="visualEditorTitle">
+      <div class="demo-modal-header">
+        <div>
+          <span class="modal-badge">Live Media &amp; Content Editor</span>
+          <h3 id="visualEditorTitle">Edit Showcase Visuals &amp; Captions</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeVisualEditorBtn" aria-label="Close editor">✕</button>
+      </div>
+      <div class="demo-stage" id="visualEditorBody"></div>
+    </div>
+  </div>
+
+  <!-- Live Demo Sandbox Modal -->
+  <div class="modal-backdrop" id="demoModal" aria-hidden="true">
+    <div class="modal-box demo-sandbox-box" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+      <div class="demo-modal-header">
+        <div><span class="modal-badge">Interactive Concept Sandbox</span><h3 id="demoModalTitle">Concept Demo</h3></div>
+        <button type="button" class="modal-close" id="demoModalClose" aria-label="Close demo">✕</button>
+      </div>
+      <div class="demo-stage" id="demoStage"></div>
+      <div class="demo-modal-footer">
+        <span class="demo-disclaimer">* Original NEXBUILD demonstration concept for preview purposes.</span>
+        <a href="#contact" class="btn btn-primary" id="demoModalCta">Request Similar Website</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div class="modal-backdrop" id="privacyModal" aria-hidden="true">
+    <div class="modal-box demo-sandbox-box" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+      <div class="demo-modal-header">
+        <div><span class="modal-badge">Trust &amp; Transparency</span><h3 id="privacyModalTitle">Privacy &amp; Inquiry Data Notice</h3></div>
+        <button type="button" class="modal-close" id="privacyModalClose" aria-label="Close privacy notice">✕</button>
+      </div>
+      <div class="demo-stage">
+        <p style="color:#CBD5E1; font-size:0.94rem; margin-bottom:0.85rem;">NEXBUILD (Visakhapatnam, India) respects your privacy. Information submitted through our project inquiry or website audit tools is used solely to review your website requirements and respond to your request.</p>
+        <p style="color:#94A3B8; font-size:0.9rem;">We never sell, rent, or share your contact details with third-party marketers. Local theme and audit preferences are stored only in your own browser storage.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
