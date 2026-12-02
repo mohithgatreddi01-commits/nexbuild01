@@ -1,0 +1,9 @@
+{
+  "name": "NEXBUILD Web & Local SEO Studio",
+  "short_name": "NEXBUILD",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

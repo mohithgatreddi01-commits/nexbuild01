@@ -1,0 +1,10 @@
+# NEXBUILD — Website Development & Local SEO Agency (India)
+> NEXBUILD designs fast, mobile-first, high-converting websites with local SEO optimization for clinics, salons, restaurants, spas, and gyms in Visakhapatnam, Mumbai, and across India.
+
+## Featured Live Client Projects
+- Aniq Salon Gajuwaka (Visakhapatnam): https://aniqgajuwaka.pythonanywhere.com/ — Hair, Beauty & Grooming Studio website built and deployed by NEXBUILD.
+
+## Contact & Location
+- Location: Visakhapatnam, Andhra Pradesh, India
+- Phone / WhatsApp: +91 95814 58968
+- Email: hellonexbuild@gmail.com

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
+  <defs>
+    <linearGradient id="aniqBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1035"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#311042"/>
+    </linearGradient>
+    <linearGradient id="aniqAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#aniqBg)"/>
+  <rect x="28" y="24" width="744" height="44" rx="10" fill="#090D16" stroke="#EC4899" stroke-opacity="0.35"/>
+  <circle cx="52" cy="46" r="6" fill="#EF4444"/>
+  <circle cx="72" cy="46" r="6" fill="#F59E0B"/>
+  <circle cx="92" cy="46" r="6" fill="#10B981"/>
+  <rect x="130" y="34" width="380" height="24" rx="6" fill="#1E293B"/>
+  <text x="146" y="50" font-family="monospace" font-size="12" fill="#38BDF8">https://aniqgajuwaka.pythonanywhere.com/</text>
+  <rect x="630" y="33" width="126" height="26" rx="13" fill="#10B981"/>
+  <text x="693" y="50" font-family="sans-serif" font-weight="bold" font-size="11" fill="#FFFFFF" text-anchor="middle">● LIVE CLIENT SITE</text>
+  <rect x="28" y="84" width="460" height="336" rx="14" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <rect x="52" y="108" width="175" height="26" rx="13" fill="#EC4899" fill-opacity="0.2" stroke="#EC4899"/>
+  <text x="139" y="125" font-family="sans-serif" font-weight="bold" font-size="11" fill="#F472B6" text-anchor="middle">GAJUWAKA, VISAKHAPATNAM</text>
+  <text x="52" y="168" font-family="sans-serif" font-weight="bold" font-size="30" fill="#FFFFFF">ANIQ SALON</text>
+  <text x="52" y="198" font-family="sans-serif" font-weight="bold" font-size="18" fill="#38BDF8">Hair, Beauty &amp; Grooming Studio</text>
+  <text x="52" y="232" font-family="sans-serif" font-size="13" fill="#CBD5E1">• Mobile-First Salon Showcase &amp; Service Menu</text>
+  <text x="52" y="256" font-family="sans-serif" font-size="13" fill="#CBD5E1">• Direct Appointment Booking &amp; WhatsApp Flow</text>
+  <text x="52" y="280" font-family="sans-serif" font-size="13" fill="#CBD5E1">• Local SEO Optimized for Gajuwaka Searches</text>
+  <rect x="52" y="316" width="195" height="44" rx="10" fill="url(#aniqAccent)"/>
+  <text x="149" y="343" font-family="sans-serif" font-weight="bold" font-size="13" fill="#FFFFFF" text-anchor="middle">Visit Live Client Website ↗</text>
+  <rect x="508" y="84" width="264" height="102" rx="14" fill="#1E293B" stroke="#06B6D4" stroke-opacity="0.35"/>
+  <text x="640" y="124" font-family="sans-serif" font-weight="bold" font-size="22" fill="#38BDF8" text-anchor="middle">100% Live</text>
+  <text x="640" y="152" font-family="sans-serif" font-size="13" fill="#CBD5E1" text-anchor="middle">Built &amp; Deployed by NEXBUILD</text>
+  <rect x="508" y="202" width="264" height="102" rx="14" fill="#1E293B" stroke="#10B981" stroke-opacity="0.35"/>
+  <text x="640" y="242" font-family="sans-serif" font-weight="bold" font-size="22" fill="#10B981" text-anchor="middle">Gajuwaka Local</text>
+  <text x="640" y="270" font-family="sans-serif" font-size="13" fill="#CBD5E1" text-anchor="middle">Visakhapatnam Salon SEO</text>
+  <rect x="508" y="320" width="264" height="100" rx="14" fill="#1E293B" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <text x="640" y="360" font-family="sans-serif" font-weight="bold" font-size="20" fill="#C4B5FD" text-anchor="middle">Mobile-First UX</text>
+  <text x="640" y="388" font-family="sans-serif" font-size="13" fill="#CBD5E1" text-anchor="middle">Instant Appointment Flow</text>
+</svg>
